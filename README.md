@@ -1,12 +1,24 @@
-## Hi there 👋
 
+<div align="left">
 
-# [Khawar Ali](https://github.com/KhawarAli09/KhawarAli09/)
+# Khawar Ali
 
-**Computer Science Student | Developer · Pakistan**
+**Computer Science Student · Pakistan**
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=dark&hide_border=false&background=1b1b27&ring=6c9eff&fire=6c9eff&currStreakLabel=c792ea&sideLabels=6c9eff&dates=2dd4bf)
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=KhawarAli09&theme=dark&hide_border=false&background=1B1B27&ring=6C9EFF&fire=6C9EFF&currStreakLabel=C792EA&sideLabels=6C9EFF&dates=2DD4BF)
+
+</div>
 
 ---
 
-React · Next.js · JavaScript · Tailwind CSS · Git · Python · Computer Vision
+<div align="left">
+
+### Technologies & Tools
+
+`React` · `Next.js` · `Python` · `C++` · `Git` · `Computer Vision`
+
+</div>
