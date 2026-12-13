@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-# [KhawarAli09](https://github.com/KhawarAli09/KhawarAli09/)
+# [Khawar Ali](https://github.com/KhawarAli09/KhawarAli09/)
 
 **Computer Science Student | Developer · Pakistan**
 
